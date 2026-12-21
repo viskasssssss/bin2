@@ -4,14 +4,14 @@ version = 4
 
 [[package]]
 name = "bin2"
-version = "0.2.6"
+version = "0.2.7"
 dependencies = [
  "bin2-derive",
 ]
 
 [[package]]
 name = "bin2-derive"
-version = "0.2.1"
+version = "0.2.2"
 dependencies = [
  "proc-macro2",
  "quote",

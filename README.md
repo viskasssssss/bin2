@@ -95,7 +95,7 @@ dual licensed as above, without any additional terms or conditions.
 ---
 
 <p align="center">
-    <a href="boosty.to/viskas.dev/donate">
+    <a href="https://boosty.to/viskas.dev/donate">
         <img src="https://img.shields.io/badge/Boosty-viskas.dev-F15F2C?style=social&logo=ko-fi"
             alt="License: MIT OR Apache 2.0">
     </a>
