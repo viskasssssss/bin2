@@ -1,12 +1,32 @@
 
-# bin2
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="/resources/branding/bin2-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="/resources/branding/bin2-light.svg" />
+    <img alt="bin2 logo" src="/resources/branding/bin2-light.svg" height="300" width="200" />
+  </picture>
+</h1>
 
-![Crates.io License](https://img.shields.io/crates/l/bin2)
-![Crates.io Version](https://img.shields.io/crates/v/bin2)
+<h4 align="center">Library designed to make binary data serialization and deserialization straightforward</h4>
 
----
+<p align="center">
+    <a href="https://opensource.org/licenses">
+        <img src="https://img.shields.io/crates/l/bin2"
+            alt="License: MIT OR Apache 2.0">
+    </a>
+    <a href="https://crates.io/crates/bin2">
+        <img src="https://img.shields.io/crates/v/bin2"
+            alt="Crates.io">
+    </a>
+</p>
 
-**bin2 is a Rust library designed to make binary data serialization and deserialization straightforward.**
+
+<p align="center">
+  <a href="#quick-usage">Quick Usage</a> •
+  <a href="#installation">Installation</a> •
+  <a href="#examples">Examples</a> •
+  <a href="#license">License</a>
+</p>
 
 ## Quick Usage
 
@@ -71,3 +91,16 @@ Unless you explicitly state otherwise, any contribution intentionally submitted
 for inclusion in bin2 by you, as defined in the Apache-2.0 license, shall be
 dual licensed as above, without any additional terms or conditions.
 </sub>
+
+---
+
+<p align="center">
+    <a href="boosty.to/viskas.dev/donate">
+        <img src="https://img.shields.io/badge/Boosty-viskas.dev-F15F2C?style=social&logo=ko-fi"
+            alt="License: MIT OR Apache 2.0">
+    </a>
+    <a href="https://www.youtube.com/@visk4s">
+        <img src="https://img.shields.io/badge/YouTube-@visk4s-FF0000?style=social&logo=youtube"
+            alt="License: MIT OR Apache 2.0">
+    </a>
+</p>

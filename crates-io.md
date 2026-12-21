@@ -1,9 +1,12 @@
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="/resources/branding/bin2-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="/resources/branding/bin2-light.svg" />
+    <img alt="bin2 logo" src="/resources/branding/bin2-light.svg" height="300" width="200" />
+  </picture>
+</h1>
 
-# bin2
-
----
-
-**bin2 is a Rust library designed to make binary data serialization and deserialization straightforward.**
+<h4 align="center">Library designed to make binary data serialization and deserialization straightforward</h4>
 
 ## Usage
 
